@@ -10,7 +10,7 @@ In order to add new icons to the custom font:
 ```html
 <style>
   @font-face {
-    font-family: 'my-cool-font';
+    font-family: 'vaadin-custom-font';
     src: url(data:application/font-woff;charset=utf-8;base64,<paste-your-encoded-string-here>) format('woff');
     font-weight: normal;
     font-style: normal;
@@ -21,6 +21,6 @@ In order to add new icons to the custom font:
 ```css
 .some-element:before {
   content: '\e900';
-  font-family: 'my-cool-font';
+  font-family: 'vaadin-custom-font';
 }
 ```
